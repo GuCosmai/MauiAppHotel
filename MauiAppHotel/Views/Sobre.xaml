@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.Sobre"
+             Title="Sobre"
+             BackgroundColor="{AppThemeBinding Light=White, Dark=Black}">
+
+    <ContentPage.Background>
+        
+        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+
+            <GradientStop Color="#4A90E2" Offset="0.0" />
+
+            <GradientStop Color="#003366" Offset="1.0" />
+
+        </LinearGradientBrush>
+        
+    </ContentPage.Background>
+    
+    <VerticalStackLayout Spacing="20" 
+                         Padding="30" 
+                         VerticalOptions="Center"
+                         HorizontalOptions="Center">
+
+        <!-- Título -->
+        <Label Text="Aplicativo Hotel" 
+               FontSize="32" 
+               FontAttributes="Bold" 
+               TextColor="{AppThemeBinding Light=Black, Dark=White}"
+               HorizontalOptions="Center" />
+
+        <!-- Nome -->
+        <Label Text="Desenvolvedor: Gustavo Cosmai" 
+               FontSize="18" 
+               TextColor="{AppThemeBinding Light=DarkGray, Dark=LightGray}"
+               HorizontalOptions="Center" />
+
+        <!-- Ano -->
+        <Label Text="Ano de Desenvolvimento: 2026" 
+               FontSize="18" 
+               TextColor="{AppThemeBinding Light=DarkGray, Dark=LightGray}"
+               HorizontalOptions="Center" />
+
+        <Button Text="Voltar" 
+        Clicked="Button_Voltar_Clicked" 
+        Margin="0,30,0,0" 
+        HorizontalOptions="Center"
+        WidthRequest="200"/>
+        
+    </VerticalStackLayout>
+</ContentPage>
